@@ -40,13 +40,13 @@ def extract_pages(input_path, output_path, pages_to_extract):
 if __name__ == "__main__":
     # ===== 用户自定义区域 =====
     input_pdf = "input/CIPM_paper.pdf"        # 原PDF路径
-    output_pdf = "output/CIPM_paper_1.pdf"    # 输出PDF路径
+    output_pdf = "output/CIPM_paper_64-79.pdf"    # 输出PDF路径
 
     # 支持三种写法：
     # 1️⃣ 单页: [3]
     # 2️⃣ 连续页: list(range(5, 11))  # 提取5~10页
     # 3️⃣ 多个不连续页: [1, 3, 7, 10]
     # pages = [2, 4, 7]
-    pages = list(range(1, 25))
+    pages = list(range(64, 80))  # 提取64~79页
 
     extract_pages(input_pdf, output_pdf, pages)
